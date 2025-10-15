@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "SVA_VSC/src",
+        "UD_02_File/src/es/ciudadescolar"
+    ],
+    "java.project.referencedLibraries": []
+}
